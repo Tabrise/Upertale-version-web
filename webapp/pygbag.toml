@@ -1,0 +1,23 @@
+[pygbag]
+# Configuration pour pygbag
+title = "Upertale Game"
+width = 480
+height = 360
+archive = "webapp"
+cdn = "https://pygame-web.github.io/archives/0.9/"
+autorun = 0
+ume_block = 1
+can_close = 0
+gui_debug = 0
+user_canvas = 0
+user_canvas_managed = 0
+_sdl2 = "canvas"
+xtermjs = "0"
+PYBUILD = "3.12"
+
+[pygbag.canvas]
+# Configuration du canvas
+background_color = "#101014"  # Couleur de fond du jeu
+border = "0px"
+width = "100%"
+height = "100%"
